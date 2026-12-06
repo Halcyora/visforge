@@ -1,0 +1,11 @@
+# Exact versions VisForge was validated with (pixel hashes are only guaranteed identical
+# under the same matplotlib / Pillow / numpy versions). Used by the Dockerfile.
+matplotlib==3.11.2
+Pillow==11.3.0
+networkx==3.7
+numpy==2.0.0
+pandas==2.2.3
+pydantic==2.13.5
+requests==2.34.2
+streamlit==1.42.2
+pytest==9.2.0

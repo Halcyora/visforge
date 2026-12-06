@@ -1,0 +1,41 @@
+[chart] group 1/6 admitted (5 variants, seed 3479508547)
+[chart] group 2/6 admitted (5 variants, seed 1337296505)
+[chart] group 3/6 admitted (5 variants, seed 1875455857)
+[chart] group 4/6 admitted (5 variants, seed 3734390460)
+[chart] group 5/6 admitted (5 variants, seed 3409725490)
+[chart] group 6/6 admitted (5 variants, seed 1579162854)
+[graph] group 1/6 admitted (4 variants, seed 1719523527)
+[graph] group 2/6 admitted (4 variants, seed 3239377105)
+[graph] group 3/6 admitted (4 variants, seed 1406290668)
+[graph] group 4/6 admitted (4 variants, seed 3691249286)
+[graph] group 5/6 admitted (4 variants, seed 4134271738)
+[graph] group 6/6 admitted (4 variants, seed 3572378945)
+[document] group 1/6 admitted (4 variants, seed 870486657)
+[document] group 2/6 admitted (4 variants, seed 2626060733)
+[document] group 3/6 admitted (4 variants, seed 3126171921)
+[document] group 4/6 admitted (4 variants, seed 3557191502)
+[document] group 5/6 admitted (4 variants, seed 1922610633)
+[document] group 6/6 admitted (4 variants, seed 2550543278)
+[chart] reproducibility: MATCH
+[graph] reproducibility: MATCH
+[document] reproducibility: MATCH
+
+[generate] 78 tasks in 18 counterfactual groups -> data\demo\dataset.jsonl
+[validate] pass rate 100.0% (generated 78, rejected 0)
+[repro]    hash match: True  (17.3s)
+  [78/78] PASS document-2550543278__rotation_skew pred='Copper Wire 2mm' gt='Copper Wire 2mm'
+
+[evaluate] provider=mock model=mock-vlm-v1 n=78 errors=0
+  overall 78.2% | clean 100.0% | perturbed 71.7% | drop 28.3%
+  counterfactual flips: 17/60 pairs (flip rate 28.3%)
+    deceptive_axis       flip rate 33.3% (2/6)
+    low_contrast_noise   flip rate 27.8% (5/18)
+    rotation_skew        flip rate 27.8% (5/18)
+    visual_clutter       flip rate 27.8% (5/18)
+[diagnose] 18 groups: reasoning failures 1 | perception failures 0 | robustness flips 15 | fully robust groups 6
+  [18/18] PASS document-2550543278__clean pred='Copper Wire 2mm' gt='Copper Wire 2mm'
+
+[text-control] provider=mock model=mock-vlm-v1 groups=18 errors=0 reasoning accuracy 94.4%
+[diagnose] 18 groups: reasoning failures 1 | perception failures 0 | robustness flips 15 | fully robust groups 6
+
+[report] C:\Users\P7120483\Downloads\innodata\visforge\data\demo\report.html

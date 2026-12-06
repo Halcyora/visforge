@@ -1,0 +1,157 @@
+{
+  "name": "VisForge - Counterfactual Visual Task Factory",
+  "version": "1.0.0",
+  "config": {
+    "seed": 42,
+    "tasks_per_domain": 6,
+    "domains": [
+      "chart",
+      "graph",
+      "document"
+    ],
+    "perturbations": [
+      "clean",
+      "deceptive_axis",
+      "visual_clutter",
+      "low_contrast_noise",
+      "rotation_skew"
+    ],
+    "supported_perturbations_by_domain": {
+      "chart": [
+        "clean",
+        "deceptive_axis",
+        "visual_clutter",
+        "low_contrast_noise",
+        "rotation_skew"
+      ],
+      "graph": [
+        "clean",
+        "visual_clutter",
+        "low_contrast_noise",
+        "rotation_skew"
+      ],
+      "document": [
+        "clean",
+        "visual_clutter",
+        "low_contrast_noise",
+        "rotation_skew"
+      ]
+    },
+    "max_retries": 5
+  },
+  "stats": {
+    "groups_attempted": 18,
+    "groups_admitted": 18,
+    "groups_rejected": 0,
+    "tasks_generated": 78,
+    "tasks_passed": 78,
+    "tasks_rejected": 0,
+    "validation_pass_rate": 1.0
+  },
+  "reproducibility": {
+    "checked": true,
+    "all_match": true,
+    "per_domain": {
+      "chart": {
+        "seed": 3479508547,
+        "variants_checked": 5,
+        "double_run_match": true,
+        "matches_dataset": true,
+        "sha256": {
+          "chart-3479508547__clean": "cdb541088007c2fe613ff731a0da167736016d4a75a20b30c0d1946f3aff8e95",
+          "chart-3479508547__deceptive_axis": "ec84fab33e90d5f97c75da070032f2b6078e6efb1b9077489872a8d12c6b946c",
+          "chart-3479508547__visual_clutter": "946c5ee05b6491af20d09367095ee242d554083ed0e3e4b5d9b54a26e07e024f",
+          "chart-3479508547__low_contrast_noise": "ce5a658b853ce388088fb08466cfa808d5ad054b88ca28f8d174ac19cd6d2cb5",
+          "chart-3479508547__rotation_skew": "40257d0371129d28bf8949ef492c923d6454e103235e67464a2a4f9177883f8f"
+        }
+      },
+      "graph": {
+        "seed": 1719523527,
+        "variants_checked": 4,
+        "double_run_match": true,
+        "matches_dataset": true,
+        "sha256": {
+          "graph-1719523527__clean": "6485232aff4f3dfbbd25521c9131493f6562490c6c44eabbe475c17d586614bd",
+          "graph-1719523527__visual_clutter": "935d7acc6ec583b1e1e12d3af44f6cedb5c2779b100011cc4d8f684c041e919c",
+          "graph-1719523527__low_contrast_noise": "64010ce281907daf2fd6e686324d8db495c88565a2ddd355b85c67f7fbb352b4",
+          "graph-1719523527__rotation_skew": "6698546da2dfc1e2742ea5b2eb3cc91a6f35e7b5c8cf813b65fd1cfc3543eee7"
+        }
+      },
+      "document": {
+        "seed": 870486657,
+        "variants_checked": 4,
+        "double_run_match": true,
+        "matches_dataset": true,
+        "sha256": {
+          "document-870486657__clean": "e4d1f4d2d396078ce545b4d9daf4866dc4f2b53974e02ef95f181dd431e2e39f",
+          "document-870486657__visual_clutter": "374db8c0fc8cf5f651abdcf4b2f5768d04120406a71595aca6e12fe60cbd548b",
+          "document-870486657__low_contrast_noise": "501a574adaedc9f1e8a78a8425dfaa5cb71333ebeaf7cad75f75e5b39c6af42a",
+          "document-870486657__rotation_skew": "6a73861c330348156db662c7bba2d80ac652c6cdf6ebb22ebd12391a40b4b1ad"
+        }
+      }
+    }
+  },
+  "diversity": {
+    "groups": 18,
+    "tasks": 78,
+    "by_domain": {
+      "chart": 30,
+      "graph": 24,
+      "document": 24
+    },
+    "by_perturbation": {
+      "clean": 18,
+      "deceptive_axis": 6,
+      "visual_clutter": 18,
+      "low_contrast_noise": 18,
+      "rotation_skew": 18
+    },
+    "groups_by_sub_type": {
+      "line_chart": 3,
+      "grouped_bar": 1,
+      "bar_chart": 2,
+      "shortest_path": 1,
+      "reachability": 3,
+      "max_in_degree": 1,
+      "max_out_degree": 1,
+      "invoice_audit": 2,
+      "invoice_sum_two": 1,
+      "invoice_line_total": 1,
+      "invoice_max_line": 2
+    },
+    "groups_by_question_kind": {
+      "threshold_count": 3,
+      "argmin": 2,
+      "difference": 1,
+      "shortest_path": 1,
+      "reachability": 3,
+      "max_in_degree": 1,
+      "max_out_degree": 1,
+      "audit": 2,
+      "sum_two": 1,
+      "line_total": 1,
+      "max_line": 2
+    },
+    "groups_by_difficulty": {
+      "hard": 5,
+      "medium": 10,
+      "easy": 3
+    },
+    "groups_by_answer_type": {
+      "number": 7,
+      "string": 6,
+      "boolean": 5
+    },
+    "unique_questions": 16,
+    "unique_answers": 14
+  },
+  "rejections": [],
+  "environment": {
+    "python": "3.12.10",
+    "matplotlib": "3.11.2",
+    "pillow": "11.3.0",
+    "numpy": "2.0.0",
+    "networkx": "3.7",
+    "pydantic": "2.13.5"
+  }
+}

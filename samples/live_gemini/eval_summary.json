@@ -1,0 +1,201 @@
+{
+  "provider": "gemini",
+  "model": "gemini-flash-lite-latest",
+  "n_results": 26,
+  "n_errors": 0,
+  "overall_accuracy": 0.7692,
+  "clean_accuracy": 0.8333,
+  "perturbed_accuracy": 0.75,
+  "accuracy_drop": 0.0833,
+  "mean_latency_ms": 3890.6,
+  "by_domain": {
+    "chart": {
+      "n": 10,
+      "accuracy": 0.9
+    },
+    "document": {
+      "n": 8,
+      "accuracy": 0.375
+    },
+    "graph": {
+      "n": 8,
+      "accuracy": 1.0
+    }
+  },
+  "by_perturbation": {
+    "clean": {
+      "n": 6,
+      "accuracy": 0.8333
+    },
+    "deceptive_axis": {
+      "n": 2,
+      "accuracy": 1.0
+    },
+    "low_contrast_noise": {
+      "n": 6,
+      "accuracy": 0.6667
+    },
+    "rotation_skew": {
+      "n": 6,
+      "accuracy": 0.6667
+    },
+    "visual_clutter": {
+      "n": 6,
+      "accuracy": 0.8333
+    }
+  },
+  "by_difficulty": {
+    "hard": {
+      "n": 13,
+      "accuracy": 0.6154
+    },
+    "medium": {
+      "n": 13,
+      "accuracy": 0.9231
+    }
+  },
+  "matrix": {
+    "chart": {
+      "clean": 1.0,
+      "deceptive_axis": 1.0,
+      "visual_clutter": 1.0,
+      "low_contrast_noise": 0.5,
+      "rotation_skew": 1.0
+    },
+    "graph": {
+      "clean": 1.0,
+      "visual_clutter": 1.0,
+      "low_contrast_noise": 1.0,
+      "rotation_skew": 1.0
+    },
+    "document": {
+      "clean": 0.5,
+      "visual_clutter": 0.5,
+      "low_contrast_noise": 0.5,
+      "rotation_skew": 0.0
+    }
+  },
+  "counterfactual": {
+    "definition": "flip = clean variant PASS and perturbed variant FAIL within the same group",
+    "n_groups": 6,
+    "clean_pass_groups": 5,
+    "pairs_evaluated": 17,
+    "flips": 2,
+    "flip_rate": 0.1176,
+    "reverse_flips": 0,
+    "by_domain": {
+      "chart": {
+        "pairs": 8,
+        "flips": 1,
+        "flip_rate": 0.125
+      },
+      "document": {
+        "pairs": 3,
+        "flips": 1,
+        "flip_rate": 0.3333
+      },
+      "graph": {
+        "pairs": 6,
+        "flips": 0,
+        "flip_rate": 0.0
+      }
+    },
+    "by_perturbation": {
+      "deceptive_axis": {
+        "pairs": 2,
+        "flips": 0,
+        "flip_rate": 0.0
+      },
+      "low_contrast_noise": {
+        "pairs": 5,
+        "flips": 1,
+        "flip_rate": 0.2
+      },
+      "rotation_skew": {
+        "pairs": 5,
+        "flips": 1,
+        "flip_rate": 0.2
+      },
+      "visual_clutter": {
+        "pairs": 5,
+        "flips": 0,
+        "flip_rate": 0.0
+      }
+    },
+    "by_domain_perturbation": {
+      "chart|deceptive_axis": {
+        "pairs": 2,
+        "flips": 0,
+        "flip_rate": 0.0
+      },
+      "chart|low_contrast_noise": {
+        "pairs": 2,
+        "flips": 1,
+        "flip_rate": 0.5
+      },
+      "chart|rotation_skew": {
+        "pairs": 2,
+        "flips": 0,
+        "flip_rate": 0.0
+      },
+      "chart|visual_clutter": {
+        "pairs": 2,
+        "flips": 0,
+        "flip_rate": 0.0
+      },
+      "document|low_contrast_noise": {
+        "pairs": 1,
+        "flips": 0,
+        "flip_rate": 0.0
+      },
+      "document|rotation_skew": {
+        "pairs": 1,
+        "flips": 1,
+        "flip_rate": 1.0
+      },
+      "document|visual_clutter": {
+        "pairs": 1,
+        "flips": 0,
+        "flip_rate": 0.0
+      },
+      "graph|low_contrast_noise": {
+        "pairs": 2,
+        "flips": 0,
+        "flip_rate": 0.0
+      },
+      "graph|rotation_skew": {
+        "pairs": 2,
+        "flips": 0,
+        "flip_rate": 0.0
+      },
+      "graph|visual_clutter": {
+        "pairs": 2,
+        "flips": 0,
+        "flip_rate": 0.0
+      }
+    },
+    "events": [
+      {
+        "group_id": "chart-3479508547",
+        "domain": "chart",
+        "perturbation": "low_contrast_noise",
+        "clean_task_id": "chart-3479508547__clean",
+        "perturbed_task_id": "chart-3479508547__low_contrast_noise",
+        "ground_truth": "2",
+        "clean_prediction": "2",
+        "perturbed_prediction": "3"
+      },
+      {
+        "group_id": "document-2626060733",
+        "domain": "document",
+        "perturbation": "rotation_skew",
+        "clean_task_id": "document-2626060733__clean",
+        "perturbed_task_id": "document-2626060733__rotation_skew",
+        "ground_truth": "1222.50",
+        "clean_prediction": "1222.50",
+        "perturbed_prediction": "8920.78"
+      }
+    ]
+  },
+  "modality": "image"
+}

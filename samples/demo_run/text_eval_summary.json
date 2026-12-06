@@ -1,0 +1,70 @@
+{
+  "provider": "sarvam",
+  "model": "sarvam-105b",
+  "n_results": 18,
+  "n_errors": 0,
+  "overall_accuracy": 1.0,
+  "clean_accuracy": 1.0,
+  "perturbed_accuracy": null,
+  "accuracy_drop": null,
+  "mean_latency_ms": 2338.0,
+  "by_domain": {
+    "chart": {
+      "n": 6,
+      "accuracy": 1.0
+    },
+    "document": {
+      "n": 6,
+      "accuracy": 1.0
+    },
+    "graph": {
+      "n": 6,
+      "accuracy": 1.0
+    }
+  },
+  "by_perturbation": {
+    "clean": {
+      "n": 18,
+      "accuracy": 1.0
+    }
+  },
+  "by_difficulty": {
+    "easy": {
+      "n": 3,
+      "accuracy": 1.0
+    },
+    "hard": {
+      "n": 5,
+      "accuracy": 1.0
+    },
+    "medium": {
+      "n": 10,
+      "accuracy": 1.0
+    }
+  },
+  "matrix": {
+    "chart": {
+      "clean": 1.0
+    },
+    "graph": {
+      "clean": 1.0
+    },
+    "document": {
+      "clean": 1.0
+    }
+  },
+  "counterfactual": {
+    "definition": "flip = clean variant PASS and perturbed variant FAIL within the same group",
+    "n_groups": 18,
+    "clean_pass_groups": 18,
+    "pairs_evaluated": 0,
+    "flips": 0,
+    "flip_rate": null,
+    "reverse_flips": 0,
+    "by_domain": {},
+    "by_perturbation": {},
+    "by_domain_perturbation": {},
+    "events": []
+  },
+  "modality": "text"
+}

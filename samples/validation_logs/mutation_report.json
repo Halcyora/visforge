@@ -1,0 +1,112 @@
+{
+  "baseline": "43 passed, 1 warning in 36.50s",
+  "killed": 13,
+  "total": 13,
+  "mutation_score": 1.0,
+  "mutants": [
+    {
+      "id": "grader-tolerance",
+      "file": "src/evaluator.py",
+      "intent": "numeric grader accepts answers 50% off",
+      "status": "KILLED",
+      "detail": "1 failed, 19 passed, 1 warning in 74.86s (0:01:14)",
+      "seconds": 78.6
+    },
+    {
+      "id": "grader-bool-no",
+      "file": "src/evaluator.py",
+      "intent": "boolean grader no longer understands 'No'",
+      "status": "KILLED",
+      "detail": "1 failed, 25 passed, 1 warning in 75.57s (0:01:15)",
+      "seconds": 79.3
+    },
+    {
+      "id": "grader-case",
+      "file": "src/evaluator.py",
+      "intent": "string grader becomes case-sensitive",
+      "status": "KILLED",
+      "detail": "1 failed, 14 passed, 1 warning in 74.68s (0:01:14)",
+      "seconds": 78.4
+    },
+    {
+      "id": "flip-inverted",
+      "file": "src/evaluator.py",
+      "intent": "counterfactual flips counted on perturbed PASS",
+      "status": "KILLED",
+      "detail": "1 failed, 12 passed, 1 warning in 75.24s (0:01:15)",
+      "seconds": 79.0
+    },
+    {
+      "id": "attribution-perception",
+      "file": "src/evaluator.py",
+      "intent": "perception failures mis-attributed",
+      "status": "KILLED",
+      "detail": "1 failed, 12 passed, 1 warning in 74.41s (0:01:14)",
+      "seconds": 78.1
+    },
+    {
+      "id": "gate-blank-image",
+      "file": "src/validators.py",
+      "intent": "validation gate admits blank images",
+      "status": "KILLED",
+      "detail": "1 failed, 7 passed, 1 warning in 58.91s",
+      "seconds": 64.2
+    },
+    {
+      "id": "gate-hash",
+      "file": "src/validators.py",
+      "intent": "validation gate ignores tampered images",
+      "status": "KILLED",
+      "detail": "1 failed, 7 passed, 1 warning in 58.23s",
+      "seconds": 63.4
+    },
+    {
+      "id": "gate-oracle",
+      "file": "src/validators.py",
+      "intent": "independent oracle no longer re-derives the answer",
+      "status": "KILLED",
+      "detail": "1 failed, 9 passed, 1 warning in 61.59s (0:01:01)",
+      "seconds": 66.7
+    },
+    {
+      "id": "gate-tie",
+      "file": "src/validators.py",
+      "intent": "validation gate admits tied argmax/argmin",
+      "status": "KILLED",
+      "detail": "1 failed, 11 passed, 1 warning in 62.68s (0:01:02)",
+      "seconds": 67.4
+    },
+    {
+      "id": "oracle-audit-swap",
+      "file": "src/validators.py",
+      "intent": "invoice audit oracle inverted",
+      "status": "KILLED",
+      "detail": "1 failed, 2 passed, 1 warning in 16.67s",
+      "seconds": 21.5
+    },
+    {
+      "id": "perturb-unseeded",
+      "file": "src/perturbations.py",
+      "intent": "perturbation noise no longer seeded (non-deterministic pixels)",
+      "status": "KILLED",
+      "detail": "1 failed, 3 passed, 1 warning in 26.05s",
+      "seconds": 31.4
+    },
+    {
+      "id": "chart-render-unseeded",
+      "file": "src/generators/charts.py",
+      "intent": "chart clutter rendering no longer seeded",
+      "status": "KILLED",
+      "detail": "1 failed, 3 passed, 1 warning in 23.90s",
+      "seconds": 29.0
+    },
+    {
+      "id": "doc-render-unseeded",
+      "file": "src/generators/documents.py",
+      "intent": "document stamp/scanline rendering no longer seeded",
+      "status": "KILLED",
+      "detail": "1 failed, 5 passed, 1 warning in 23.96s",
+      "seconds": 29.8
+    }
+  ]
+}

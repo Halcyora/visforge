@@ -1,0 +1,355 @@
+{
+  "provider": "mock",
+  "model": "mock-vlm-v1",
+  "n_results": 78,
+  "n_errors": 0,
+  "overall_accuracy": 0.7821,
+  "clean_accuracy": 1.0,
+  "perturbed_accuracy": 0.7167,
+  "accuracy_drop": 0.2833,
+  "mean_latency_ms": 922.2,
+  "by_domain": {
+    "chart": {
+      "n": 30,
+      "accuracy": 0.7667
+    },
+    "document": {
+      "n": 24,
+      "accuracy": 0.875
+    },
+    "graph": {
+      "n": 24,
+      "accuracy": 0.7083
+    }
+  },
+  "by_perturbation": {
+    "clean": {
+      "n": 18,
+      "accuracy": 1.0
+    },
+    "deceptive_axis": {
+      "n": 6,
+      "accuracy": 0.6667
+    },
+    "low_contrast_noise": {
+      "n": 18,
+      "accuracy": 0.7222
+    },
+    "rotation_skew": {
+      "n": 18,
+      "accuracy": 0.7222
+    },
+    "visual_clutter": {
+      "n": 18,
+      "accuracy": 0.7222
+    }
+  },
+  "by_difficulty": {
+    "easy": {
+      "n": 12,
+      "accuracy": 0.8333
+    },
+    "hard": {
+      "n": 22,
+      "accuracy": 0.7727
+    },
+    "medium": {
+      "n": 44,
+      "accuracy": 0.7727
+    }
+  },
+  "matrix": {
+    "chart": {
+      "clean": 1.0,
+      "deceptive_axis": 0.6667,
+      "visual_clutter": 1.0,
+      "low_contrast_noise": 0.5,
+      "rotation_skew": 0.6667
+    },
+    "graph": {
+      "clean": 1.0,
+      "visual_clutter": 0.5,
+      "low_contrast_noise": 0.8333,
+      "rotation_skew": 0.5
+    },
+    "document": {
+      "clean": 1.0,
+      "visual_clutter": 0.6667,
+      "low_contrast_noise": 0.8333,
+      "rotation_skew": 1.0
+    }
+  },
+  "counterfactual": {
+    "definition": "flip = clean variant PASS and perturbed variant FAIL within the same group",
+    "n_groups": 18,
+    "clean_pass_groups": 18,
+    "pairs_evaluated": 60,
+    "flips": 17,
+    "flip_rate": 0.2833,
+    "reverse_flips": 0,
+    "by_domain": {
+      "chart": {
+        "pairs": 24,
+        "flips": 7,
+        "flip_rate": 0.2917
+      },
+      "document": {
+        "pairs": 18,
+        "flips": 3,
+        "flip_rate": 0.1667
+      },
+      "graph": {
+        "pairs": 18,
+        "flips": 7,
+        "flip_rate": 0.3889
+      }
+    },
+    "by_perturbation": {
+      "deceptive_axis": {
+        "pairs": 6,
+        "flips": 2,
+        "flip_rate": 0.3333
+      },
+      "low_contrast_noise": {
+        "pairs": 18,
+        "flips": 5,
+        "flip_rate": 0.2778
+      },
+      "rotation_skew": {
+        "pairs": 18,
+        "flips": 5,
+        "flip_rate": 0.2778
+      },
+      "visual_clutter": {
+        "pairs": 18,
+        "flips": 5,
+        "flip_rate": 0.2778
+      }
+    },
+    "by_domain_perturbation": {
+      "chart|deceptive_axis": {
+        "pairs": 6,
+        "flips": 2,
+        "flip_rate": 0.3333
+      },
+      "chart|low_contrast_noise": {
+        "pairs": 6,
+        "flips": 3,
+        "flip_rate": 0.5
+      },
+      "chart|rotation_skew": {
+        "pairs": 6,
+        "flips": 2,
+        "flip_rate": 0.3333
+      },
+      "chart|visual_clutter": {
+        "pairs": 6,
+        "flips": 0,
+        "flip_rate": 0.0
+      },
+      "document|low_contrast_noise": {
+        "pairs": 6,
+        "flips": 1,
+        "flip_rate": 0.1667
+      },
+      "document|rotation_skew": {
+        "pairs": 6,
+        "flips": 0,
+        "flip_rate": 0.0
+      },
+      "document|visual_clutter": {
+        "pairs": 6,
+        "flips": 2,
+        "flip_rate": 0.3333
+      },
+      "graph|low_contrast_noise": {
+        "pairs": 6,
+        "flips": 1,
+        "flip_rate": 0.1667
+      },
+      "graph|rotation_skew": {
+        "pairs": 6,
+        "flips": 3,
+        "flip_rate": 0.5
+      },
+      "graph|visual_clutter": {
+        "pairs": 6,
+        "flips": 3,
+        "flip_rate": 0.5
+      }
+    },
+    "events": [
+      {
+        "group_id": "chart-3479508547",
+        "domain": "chart",
+        "perturbation": "deceptive_axis",
+        "clean_task_id": "chart-3479508547__clean",
+        "perturbed_task_id": "chart-3479508547__deceptive_axis",
+        "ground_truth": "2",
+        "clean_prediction": "2",
+        "perturbed_prediction": "1"
+      },
+      {
+        "group_id": "chart-3479508547",
+        "domain": "chart",
+        "perturbation": "low_contrast_noise",
+        "clean_task_id": "chart-3479508547__clean",
+        "perturbed_task_id": "chart-3479508547__low_contrast_noise",
+        "ground_truth": "2",
+        "clean_prediction": "2",
+        "perturbed_prediction": "1"
+      },
+      {
+        "group_id": "chart-3479508547",
+        "domain": "chart",
+        "perturbation": "rotation_skew",
+        "clean_task_id": "chart-3479508547__clean",
+        "perturbed_task_id": "chart-3479508547__rotation_skew",
+        "ground_truth": "2",
+        "clean_prediction": "2",
+        "perturbed_prediction": "3"
+      },
+      {
+        "group_id": "chart-1337296505",
+        "domain": "chart",
+        "perturbation": "deceptive_axis",
+        "clean_task_id": "chart-1337296505__clean",
+        "perturbed_task_id": "chart-1337296505__deceptive_axis",
+        "ground_truth": "Platform",
+        "clean_prediction": "Platform",
+        "perturbed_prediction": "Payments"
+      },
+      {
+        "group_id": "chart-1337296505",
+        "domain": "chart",
+        "perturbation": "low_contrast_noise",
+        "clean_task_id": "chart-1337296505__clean",
+        "perturbed_task_id": "chart-1337296505__low_contrast_noise",
+        "ground_truth": "Platform",
+        "clean_prediction": "Platform",
+        "perturbed_prediction": "Mobile"
+      },
+      {
+        "group_id": "chart-1875455857",
+        "domain": "chart",
+        "perturbation": "rotation_skew",
+        "clean_task_id": "chart-1875455857__clean",
+        "perturbed_task_id": "chart-1875455857__rotation_skew",
+        "ground_truth": "82",
+        "clean_prediction": "82",
+        "perturbed_prediction": "58"
+      },
+      {
+        "group_id": "chart-3734390460",
+        "domain": "chart",
+        "perturbation": "low_contrast_noise",
+        "clean_task_id": "chart-3734390460__clean",
+        "perturbed_task_id": "chart-3734390460__low_contrast_noise",
+        "ground_truth": "Jul",
+        "clean_prediction": "Jul",
+        "perturbed_prediction": "Oct"
+      },
+      {
+        "group_id": "graph-1719523527",
+        "domain": "graph",
+        "perturbation": "visual_clutter",
+        "clean_task_id": "graph-1719523527__clean",
+        "perturbed_task_id": "graph-1719523527__visual_clutter",
+        "ground_truth": "16",
+        "clean_prediction": "16",
+        "perturbed_prediction": "18"
+      },
+      {
+        "group_id": "graph-3239377105",
+        "domain": "graph",
+        "perturbation": "rotation_skew",
+        "clean_task_id": "graph-3239377105__clean",
+        "perturbed_task_id": "graph-3239377105__rotation_skew",
+        "ground_truth": "Yes",
+        "clean_prediction": "Yes",
+        "perturbed_prediction": "No"
+      },
+      {
+        "group_id": "graph-1406290668",
+        "domain": "graph",
+        "perturbation": "rotation_skew",
+        "clean_task_id": "graph-1406290668__clean",
+        "perturbed_task_id": "graph-1406290668__rotation_skew",
+        "ground_truth": "No",
+        "clean_prediction": "No",
+        "perturbed_prediction": "Yes"
+      },
+      {
+        "group_id": "graph-3691249286",
+        "domain": "graph",
+        "perturbation": "visual_clutter",
+        "clean_task_id": "graph-3691249286__clean",
+        "perturbed_task_id": "graph-3691249286__visual_clutter",
+        "ground_truth": "Yes",
+        "clean_prediction": "Yes",
+        "perturbed_prediction": "No"
+      },
+      {
+        "group_id": "graph-3691249286",
+        "domain": "graph",
+        "perturbation": "low_contrast_noise",
+        "clean_task_id": "graph-3691249286__clean",
+        "perturbed_task_id": "graph-3691249286__low_contrast_noise",
+        "ground_truth": "Yes",
+        "clean_prediction": "Yes",
+        "perturbed_prediction": "No"
+      },
+      {
+        "group_id": "graph-3691249286",
+        "domain": "graph",
+        "perturbation": "rotation_skew",
+        "clean_task_id": "graph-3691249286__clean",
+        "perturbed_task_id": "graph-3691249286__rotation_skew",
+        "ground_truth": "Yes",
+        "clean_prediction": "Yes",
+        "perturbed_prediction": "No"
+      },
+      {
+        "group_id": "graph-4134271738",
+        "domain": "graph",
+        "perturbation": "visual_clutter",
+        "clean_task_id": "graph-4134271738__clean",
+        "perturbed_task_id": "graph-4134271738__visual_clutter",
+        "ground_truth": "Audit",
+        "clean_prediction": "Audit",
+        "perturbed_prediction": "Billing"
+      },
+      {
+        "group_id": "document-870486657",
+        "domain": "document",
+        "perturbation": "low_contrast_noise",
+        "clean_task_id": "document-870486657__clean",
+        "perturbed_task_id": "document-870486657__low_contrast_noise",
+        "ground_truth": "No",
+        "clean_prediction": "No",
+        "perturbed_prediction": "Yes"
+      },
+      {
+        "group_id": "document-3126171921",
+        "domain": "document",
+        "perturbation": "visual_clutter",
+        "clean_task_id": "document-3126171921__clean",
+        "perturbed_task_id": "document-3126171921__visual_clutter",
+        "ground_truth": "995.06",
+        "clean_prediction": "995.06",
+        "perturbed_prediction": "620.38"
+      },
+      {
+        "group_id": "document-1922610633",
+        "domain": "document",
+        "perturbation": "visual_clutter",
+        "clean_task_id": "document-1922610633__clean",
+        "perturbed_task_id": "document-1922610633__visual_clutter",
+        "ground_truth": "LED Panel 40W",
+        "clean_prediction": "LED Panel 40W",
+        "perturbed_prediction": "Hydraulic Hose"
+      }
+    ]
+  },
+  "modality": "image"
+}

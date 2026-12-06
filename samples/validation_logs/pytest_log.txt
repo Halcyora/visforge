@@ -1,0 +1,57 @@
+============================= test session starts =============================
+platform win32 -- Python 3.12.10, pytest-9.2.0, pluggy-1.7.0 -- C:\Users\P7120483\AppData\Local\Programs\Python\Python312\python.exe
+rootdir: C:\Users\P7120483\Downloads\innodata\visforge
+plugins: anyio-4.15.1, Faker-20.1.0, langsmith-0.14.16
+collecting ... collected 43 items
+
+tests/test_factory.py::test_generators_produce_valid_counterfactual_groups[ChartTaskGenerator] PASSED [  2%]
+tests/test_factory.py::test_generators_produce_valid_counterfactual_groups[GraphTaskGenerator] PASSED [  4%]
+tests/test_factory.py::test_generators_produce_valid_counterfactual_groups[DocumentTaskGenerator] PASSED [  6%]
+tests/test_factory.py::test_same_seed_is_pixel_and_answer_reproducible[ChartTaskGenerator] PASSED [  9%]
+tests/test_factory.py::test_same_seed_is_pixel_and_answer_reproducible[GraphTaskGenerator] PASSED [ 11%]
+tests/test_factory.py::test_same_seed_is_pixel_and_answer_reproducible[DocumentTaskGenerator] PASSED [ 13%]
+tests/test_factory.py::test_reproducible_across_processes_with_different_hash_seeds PASSED [ 16%]
+tests/test_factory.py::test_validation_gate_rejects_wrong_ground_truth_and_tampered_image PASSED [ 18%]
+tests/test_factory.py::test_validation_gate_rejects_plausible_but_wrong_answer[ChartTaskGenerator] PASSED [ 20%]
+tests/test_factory.py::test_validation_gate_rejects_plausible_but_wrong_answer[GraphTaskGenerator] PASSED [ 23%]
+tests/test_factory.py::test_validation_gate_rejects_plausible_but_wrong_answer[DocumentTaskGenerator] PASSED [ 25%]
+tests/test_factory.py::test_chart_oracle_rejects_tied_extremum PASSED    [ 27%]
+tests/test_factory.py::test_counterfactual_flips_and_three_layer_attribution PASSED [ 30%]
+tests/test_factory.py::test_grader_edge_cases[Sample C-Sample C-string-0.01-True] PASSED [ 32%]
+tests/test_factory.py::test_grader_edge_cases[  sample c. -Sample C-string-0.01-True] PASSED [ 34%]
+tests/test_factory.py::test_grader_edge_cases[Sample D-Sample C-string-0.01-False] PASSED [ 37%]
+tests/test_factory.py::test_grader_edge_cases[$1,234.50-1234.50-number-0.01-True] PASSED [ 39%]
+tests/test_factory.py::test_grader_edge_cases[1234.5 USD-1234.50-number-0.01-True] PASSED [ 41%]
+tests/test_factory.py::test_grader_edge_cases[1240-1234.50-number-0.01-True] PASSED [ 44%]
+tests/test_factory.py::test_grader_edge_cases[1260-1234.50-number-0.01-False] PASSED [ 46%]
+tests/test_factory.py::test_grader_edge_cases[12%-12-number-0.01-True] PASSED [ 48%]
+tests/test_factory.py::test_grader_edge_cases[13-12-number-0.0-False] PASSED [ 51%]
+tests/test_factory.py::test_grader_edge_cases[-15--15-number-0.0-True] PASSED [ 53%]
+tests/test_factory.py::test_grader_edge_cases[yes-Yes-boolean-0.01-True] PASSED [ 55%]
+tests/test_factory.py::test_grader_edge_cases[TRUE-Yes-boolean-0.01-True] PASSED [ 58%]
+tests/test_factory.py::test_grader_edge_cases[0-No-boolean-0.01-True] PASSED [ 60%]
+tests/test_factory.py::test_grader_edge_cases[No.-Yes-boolean-0.01-False] PASSED [ 62%]
+tests/test_factory.py::test_grader_edge_cases[maybe-No-boolean-0.01-False] PASSED [ 65%]
+tests/test_factory.py::test_grader_edge_cases[None-Yes-boolean-0.01-False] PASSED [ 67%]
+tests/test_factory.py::test_extract_answer[{"answer": "Auth", "reasoning": "most arrows"}-Auth] PASSED [ 69%]
+tests/test_factory.py::test_extract_answer[```json\n{"answer": 42, "reasoning": "sum"}\n```-42] PASSED [ 72%]
+tests/test_factory.py::test_extract_answer[Sure! Here you go: {"answer": "Yes", "reasoning": "x"} hope it helps-Yes] PASSED [ 74%]
+tests/test_factory.py::test_extract_answer[answer: 17.5, because labels-17.5] PASSED [ 76%]
+tests/test_factory.py::test_extract_answer[<think>maybe {"answer": "A"}?</think>{"answer": "B", "reasoning": "final"}-B] PASSED [ 79%]
+tests/test_factory.py::test_end_to_end_factory_mock_eval_and_report PASSED [ 81%]
+tests/test_factory.py::test_openai_style_providers_send_image_and_parse[openai-OPENAI_API_KEY] PASSED [ 83%]
+tests/test_factory.py::test_openai_style_providers_send_image_and_parse[openrouter-OPENROUTER_API_KEY] PASSED [ 86%]
+tests/test_factory.py::test_gemini_provider_payload_and_thought_parts PASSED [ 88%]
+tests/test_factory.py::test_sarvam_is_text_only_reasoning_control PASSED [ 90%]
+tests/test_factory.py::test_openai_compat_needs_no_key_and_uses_base_url PASSED [ 93%]
+tests/test_factory.py::test_missing_key_and_fail_fast PASSED             [ 95%]
+tests/test_factory.py::test_dotenv_loader_never_overrides_real_env PASSED [ 97%]
+tests/test_factory.py::test_gemini_retired_model_falls_back_to_stable_alias PASSED [100%]
+
+============================== warnings summary ===============================
+..\..\..\AppData\Local\Programs\Python\Python312\Lib\site-packages\dateutil\tz\tz.py:37
+  C:\Users\P7120483\AppData\Local\Programs\Python\Python312\Lib\site-packages\dateutil\tz\tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.fromtimestamp(timestamp, datetime.UTC).
+    EPOCH = datetime.datetime.utcfromtimestamp(0)
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+======================= 43 passed, 1 warning in 34.53s ========================
